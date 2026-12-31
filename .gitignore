@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+.kotlin/
+.claude/
+build/
+local.properties
+*.iml
+
+# Signing secrets: never commit these
+keystore.properties
+*.jks
+*.keystore
+dist/
